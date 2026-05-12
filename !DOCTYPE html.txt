@@ -303,10 +303,3 @@
 
     </div>
   </div>
-
-  <footer>
-    <p>EcoVolunteer NJ © 2026 | Connecting Communities Through Environmental Action</p>
-  </footer>
-
-</body>
-</html>
