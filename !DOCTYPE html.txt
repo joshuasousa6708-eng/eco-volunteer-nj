@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Morris County Environmental Volunteer Hub</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body{
+      background:#f4f8f4;
+      color:#1f2937;
+      line-height:1.6;
+    }
+
+    header{
+      background:linear-gradient(135deg,#1f7a3f,#2fa866);
+      color:white;
+      padding:60px 20px;
+      text-align:center;
+    }
+
+    header h1{
+      font-size:3rem;
+      margin-bottom:10px;
+    }
+
+    header p{
+      font-size:1.2rem;
+      max-width:700px;
+      margin:auto;
+    }
+
+    .container{
+      width:90%;
+      max-width:1200px;
+      margin:40px auto;
+    }
+
+    .section-title{
+      font-size:2rem;
+      margin-bottom:20px;
+      color:#14532d;
+    }
+
+    .events-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+      gap:25px;
+    }
+
+    .event-card{
+      background:white;
+      border-radius:16px;
+      padding:25px;
+      box-shadow:0 4px 12px rgba(0,0,0,0.1);
+      transition:0.3s;
+      border-left:8px solid #2fa866;
+    }
+
+    .event-card:hover{
+      transform:translateY(-5px);
+    }
+
+    .event-card h3{
+      color:#166534;
+      margin-bottom:10px;
+      font-size:1.4rem;
+    }
+
+    .event-info{
+      margin:8px 0;
+      font-size:0.95rem;
+    }
+
+    .event-info strong{
+      color:#111827;
+    }
+
+    .btn{
+      display:inline-block;
+      margin-top:15px;
+      background:#2fa866;
+      color:white;
+      padding:10px 18px;
+      text-decoration:none;
+      border-radius:8px;
+      transition:0.3s;
+      font-weight:bold;
+    }
+
+    .btn:hover{
+      background:#1f7a3f;
+    }
+
+    footer{
+      margin-top:60px;
+      background:#14532d;
+      color:white;
+      text-align:center;
+      padding:25px;
+    }
+
+    .about{
+      background:white;
+      padding:30px;
+      border-radius:16px;
+      margin-bottom:40px;
+      box-shadow:0 4px 12px rgba(0,0,0,0.08);
+    }
+
+    @media(max-width:600px){
+      header h1{
+        font-size:2rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>EcoVolunteer NJ</h1>
+    <p>
+      A volunteer hub connecting students and community members
+      with environmental service opportunities across Morris County
+      and Northern New Jersey.
+    </p>
+  </header>
+
+  <div class="container">
+
+    <section class="about">
+      <h2 class="section-title">About This Project</h2>
+      <p>
+        EcoVolunteer NJ was created to help students and residents
+        easily discover environmental volunteer opportunities in the
+        Northern New Jersey and Morris County area. Browse upcoming
+        cleanups, tree plantings, conservation projects, and community
+        sustainability events all in one place.
+      </p>
+    </section>
+
+    <h2 class="section-title">Upcoming Volunteer Events</h2>
+
+    <div class="events-grid">
+
+      <!-- EVENT 1 -->
+      <div class="event-card">
+        <h3>Park Cleanup Day</h3>
+
+        <div class="event-info">
+          <strong>Date:</strong> May 18, 2026
+        </div>
+
+        <div class="event-info">
+          <strong>Time:</strong> 9:00 AM - 12:00 PM
+        </div>
+
+        <div class="event-info">
+          <strong>Organization:</strong> Morris County Park Commission
+        </div>
+
+        <div class="event-info">
+          <strong>Location:</strong> Central Park of Morris County
+        </div>
+
+        <a class="btn" href="https://www.morrisparks.net/" target="_blank">
+          Visit Website
+        </a>
+      </div>
+
+      <!-- EVENT 2 -->
+      <div class="event-card">
+        <h3>Tree Planting Initiative</h3>
+
+        <div class="event-info">
+          <strong>Date:</strong> May 24, 2026
+        </div>
+
+        <div class="event-info">
+          <strong>Time:</strong> 10:00 AM - 1:00 PM
+        </div>
+
+        <div class="event-info">
+          <strong>Organization:</strong> New Jersey Audubon
+        </div>
+
+        <div class="event-info">
+          <strong>Location:</strong> Scherman Hoffman Wildlife Sanctuary
+        </div>
+
+        <a class="btn" href="https://njaudubon.org/" target="_blank">
+          Visit Website
+        </a>
+      </div>
+
+      <!-- EVENT 3 -->
+      <div class="event-card">
+        <h3>River Cleanup Volunteer Day</h3>
+
+        <div class="event-info">
+          <strong>Date:</strong> June 2, 2026
+        </div>
+
+        <div class="event-info">
+          <strong>Time:</strong> 8:30 AM - 11:30 AM
+        </div>
+
+        <div class="event-info">
+          <strong>Organization:</strong> Rockaway River Watershed Cabinet
+        </div>
+
+        <div class="event-info">
+          <strong>Location:</strong> Rockaway River Area
+        </div>
+
+        <a class="btn" href="https://rockawayriver.org/" target="_blank">
+          Visit Website
+        </a>
+      </div>
+
+      <!-- EVENT 4 -->
+      <div class="event-card">
+        <h3>Community Garden Volunteer Day</h3>
+
+        <div class="event-info">
+          <strong>Date:</strong> June 7, 2026
+        </div>
+
+        <div class="event-info">
+          <strong>Time:</strong> 1:00 PM - 4:00 PM
+        </div>
+
+        <div class="event-info">
+          <strong>Organization:</strong> Grow It Green Morristown
+        </div>
+
+        <div class="event-info">
+          <strong>Location:</strong> Urban Farm at Lafayette
+        </div>
+
+        <a class="btn" href="https://www.growitgreenmorristown.org/" target="_blank">
+          Visit Website
+        </a>
+      </div>
+
+      <!-- EVENT 5 -->
+      <div class="event-card">
+        <h3>Trail Restoration Project</h3>
+
+        <div class="event-info">
+          <strong>Date:</strong> June 14, 2026
+        </div>
+
+        <div class="event-info">
+          <strong>Time:</strong> 9:00 AM - 2:00 PM
+        </div>
+
+        <div class="event-info">
+          <strong>Organization:</strong> Jersey Off Road Bicycle Association
+        </div>
+
+        <div class="event-info">
+          <strong>Location:</strong> Mahlon Dickerson Reservation
+        </div>
+
+        <a class="btn" href="https://jorba.org/" target="_blank">
+          Visit Website
+        </a>
+      </div>
+
+      <!-- EVENT 6 -->
+      <div class="event-card">
+        <h3>Recycling Education Event</h3>
+
+        <div class="event-info">
+          <strong>Date:</strong> June 20, 2026
+        </div>
+
+        <div class="event-info">
+          <strong>Time:</strong> 11:00 AM - 2:00 PM
+        </div>
+
+        <div class="event-info">
+          <strong>Organization:</strong> Sustainable Jersey
+        </div>
+
+        <div class="event-info">
+          <strong>Location:</strong> Morristown Town Hall
+        </div>
+
+        <a class="btn" href="https://www.sustainablejersey.com/" target="_blank">
+          Visit Website
+        </a>
+      </div>
+
+    </div>
+  </div>
+
+  <footer>
+    <p>EcoVolunteer NJ © 2026 | Connecting Communities Through Environmental Action</p>
+  </footer>
+
+</body>
+</html>
